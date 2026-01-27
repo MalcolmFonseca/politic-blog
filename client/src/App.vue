@@ -1,11 +1,16 @@
-<script setup></script>
+<script setup>
+	import { RouterLink, RouterView } from 'vue-router'
+</script>
 
 <template>
   <h1>You did it!</h1>
-  <p>
-    Visit <a href="https://vuejs.org/" target="_blank" rel="noopener">vuejs.org</a> to read the
-    documentation
-  </p>
+  <nav>
+	  <router-link to="/">Home</router-link>
+	  <router-link to="/about">About</router-link>
+  </nav>
+  <main>
+	  <router-view />
+  </main>
 </template>
 
 <style scoped></style>

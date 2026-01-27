@@ -2,9 +2,9 @@
 </script>
 
 <template>
-	<div>
+	<h1>
 		Home
-	</div>
+	</h1>
 </template>
 
 <style scoped>
